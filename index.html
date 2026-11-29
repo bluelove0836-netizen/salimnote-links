@@ -794,7 +794,7 @@
     <script>
       const TRACKER_BASE_URL = "https://salim.builderlog.net/v1";
       const TRACKER_REDIRECT_BASE_URL = new URL(TRACKER_BASE_URL).origin;
-      const TRACKING_ENABLED = window.location.hostname === "bluelove0836-netizen.github.io";
+      const TRACKING_ENABLED = ["salimnote-links-autopilot.pages.dev", "bluelove0836-netizen.github.io"].includes(window.location.hostname);
       let validatedRequestedProductId = "";
       let pageViewSent = false;
       const VISIT_ID = (() => {
@@ -1033,7 +1033,7 @@
           '<li class="number-item" id="n' + Number(x.no) + '" data-no="' + Number(x.no) + '">' +
           '<span class="number-no">' + Number(x.no) + '번</span>' +
           '<span class="number-body">[광고] ' + esc(x.name) + '<small>' + esc(x.via || "") + (x.reel ? " · " + esc(x.reel) + " 릴스" : "") + '</small></span>' +
-          '<a class="number-go" href="' + esc(x.link) + '" target="_blank" rel="noopener sponsored">보러 가기</a></li>').join("");
+          '<a class="number-go" href="' + esc(trackedAffiliateUrl({ id: "no-" + Number(x.no) }, "number")) + '" target="_blank" rel="noopener sponsored">보러 가기</a></li>').join("");
         document.getElementById("number-section").hidden = false;
         const box = document.getElementById("number-search");
         const pick = (v) => {

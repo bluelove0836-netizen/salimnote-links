@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T13:57:13+00:00",
+    "generatedAt": "2026-12-31T23:12:07+00:00",
     "sourceCount": 139,
     "campaignCount": 20,
     "curatorLinkedCount": 1,
-    "changedCount": 107
+    "changedCount": 33
   },
   "items": [
     {
@@ -23,11 +23,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "107013",
@@ -45,11 +43,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "169814",
@@ -67,11 +63,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "212240",
@@ -89,11 +83,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "264565",
@@ -111,11 +103,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "265127",
@@ -135,7 +125,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "306933",
@@ -144,7 +134,7 @@
       "currentName": "하우스레시피 휴지통/건조대/욕실용품 생활용품 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-46% 59,900원, 무료배송. 리뷰 4.7점, 51,752개",
+      "promoText": "-46% 59,900원, 무료배송. 리뷰 4.7점, 51,755개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-494171729145856.png?w=1200",
       "category": "cleaning",
       "campaignBadges": [],
@@ -157,7 +147,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "318856",
@@ -175,11 +165,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "329364",
@@ -199,7 +187,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "335226",
@@ -208,7 +196,7 @@
       "currentName": "틈새공간까지 알차게, 모노서랍장 ~5단 8colors",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-31% 21,900원, 무료배송. 리뷰 4.4점, 30,648개",
+      "promoText": "-31% 21,900원, 무료배송. 리뷰 4.4점, 30,649개",
       "imageUrl": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/deals/169441418777116645.PNG?w=1200",
       "category": "storage",
       "campaignBadges": [],
@@ -221,7 +209,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "345755",
@@ -239,11 +227,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "348334",
@@ -261,11 +247,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "412330",
@@ -283,11 +267,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "438192",
@@ -305,11 +287,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "438398",
@@ -318,7 +298,7 @@
       "currentName": "BEST 그릇세트 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-35% 159,000원, 무료배송. 리뷰 4.7점, 66,191개",
+      "promoText": "-35% 159,000원, 무료배송. 리뷰 4.7점, 66,194개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-559652854796416.jpg?w=1200",
       "category": "kitchen",
       "campaignBadges": [],
@@ -331,7 +311,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "443649",
@@ -349,11 +329,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "444838",
@@ -371,11 +349,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "447141",
@@ -393,11 +369,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "639769",
@@ -406,7 +380,7 @@
       "currentName": "플레이팅의 완성! 시라쿠스 그릇/세트 모음전 메이플/뉴욕 외",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-20% 6,600원. 리뷰 4.9점, 66,961개",
+      "promoText": "-20% 6,600원. 리뷰 4.9점, 66,964개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-551958441750656.png?w=1200",
       "category": "kitchen",
       "campaignBadges": [],
@@ -419,7 +393,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "676405",
@@ -439,11 +413,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "685694",
@@ -461,11 +433,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "767440",
@@ -485,11 +455,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "861834",
@@ -507,11 +475,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "880212",
@@ -529,11 +495,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1026292",
@@ -551,11 +515,9 @@
       "curatorUrl": "https://ozip.me/MOi5Obp?af",
       "linkNote": "식탁보 제휴 링크 확인 완료",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1068005",
@@ -573,11 +535,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1087580",
@@ -586,7 +546,7 @@
       "currentName": "미드센츄리 모던 이동식싱글/더블선반/리퍼 트롤리 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-75% 119,000원. 리뷰 4.7점, 16,404개",
+      "promoText": "-75% 119,000원. 리뷰 4.7점, 16,408개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-411494146740224.png?w=1200",
       "category": "storage",
       "campaignBadges": [],
@@ -599,7 +559,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1102710",
@@ -608,7 +568,7 @@
       "currentName": "[1/4일 단하루] 옷장/침대/소파/식탁 외 종합가구 BIG SALE~67%",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-30% 103,900원. 리뷰 4.6점, 10,018개",
+      "promoText": "-30% 103,900원. 리뷰 4.6점, 10,019개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-576661325058176.jpg?w=1200",
       "category": "kitchen",
       "campaignBadges": [
@@ -623,7 +583,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1132252",
@@ -641,11 +601,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1132309",
@@ -663,11 +621,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1132906",
@@ -685,11 +641,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1154009",
@@ -698,7 +652,7 @@
       "currentName": "매일 입속까지 씻으세요~ 리스테린!",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-44% 25,600원, 무료배송. 리뷰 4.9점, 14,831개",
+      "promoText": "-44% 25,600원, 무료배송. 리뷰 4.9점, 14,836개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-576364934103040.jpg?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -711,7 +665,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1181383",
@@ -731,11 +685,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1335095",
@@ -753,11 +705,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1384503",
@@ -775,11 +725,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1387575",
@@ -788,7 +736,7 @@
       "currentName": "BEST 가구 모음전 | 선반·행거·책상·쇼파·식탁·책장",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-69% 18,500원, 무료배송. 리뷰 4.7점, 87,008개",
+      "promoText": "-69% 18,500원, 무료배송. 리뷰 4.7점, 87,015개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-491806189748224.jpg?w=1200",
       "category": "kitchen",
       "campaignBadges": [],
@@ -801,7 +749,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1403437",
@@ -821,7 +769,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1423120",
@@ -830,7 +778,7 @@
       "currentName": "[단독특가] 호텔 욕실화·스퀴지 인기 생활용품 모음",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-49% 39,500원, 무료배송. 리뷰 4.8점, 21,662개",
+      "promoText": "-49% 39,500원, 무료배송. 리뷰 4.8점, 21,663개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-576343809298432.jpg?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -845,7 +793,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1432708",
@@ -854,7 +802,7 @@
       "currentName": "사은품 증정! 컴팩트 에어프라이어 오븐 TOA-52KR 외 주방가전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-37% 112,000원, 무료배송. 리뷰 4.8점, 4,694개",
+      "promoText": "-37% 112,000원, 무료배송. 리뷰 4.8점, 4,693개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-331745105440768.jpg?w=1200",
       "category": "kitchen",
       "campaignBadges": [
@@ -865,9 +813,11 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [],
-      "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [
+        "promoText"
+      ],
+      "changeDetected": true,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1466913",
@@ -876,7 +826,7 @@
       "currentName": "BEST 호텔 침대& 수납장& 리클라이너& 프리미엄 소파&  식탁",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-70% 299,000원. 리뷰 4.7점, 18,233개",
+      "promoText": "-70% 299,000원. 리뷰 4.7점, 18,235개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-550199336509568.jpg?w=1200",
       "category": "kitchen",
       "campaignBadges": [],
@@ -889,7 +839,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1481777",
@@ -907,11 +857,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1484379",
@@ -931,7 +879,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1487254",
@@ -949,11 +897,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1558218",
@@ -962,7 +908,7 @@
       "currentName": "철제 빨래바구니 양문형수납박스/폴리 바스켓/수납용품 특가",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-55% 84,900원, 무료배송. 리뷰 4.7점, 31,465개",
+      "promoText": "-55% 84,900원, 무료배송. 리뷰 4.7점, 31,466개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-452441180979264.png?w=1200",
       "category": "storage",
       "campaignBadges": [
@@ -977,7 +923,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1590911",
@@ -995,11 +941,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1611425",
@@ -1017,11 +961,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1612956",
@@ -1041,7 +983,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1613424",
@@ -1059,11 +1001,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1722006",
@@ -1072,7 +1012,7 @@
       "currentName": "프리미엄 규조토 세라믹 원형 칫솔꽂이 3P세트",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-28% 39,800원, 무료배송. 리뷰 4.7점, 37,185개",
+      "promoText": "-28% 39,800원, 무료배송. 리뷰 4.7점, 37,186개",
       "imageUrl": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/deals/168195499945008079.jpg?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -1085,7 +1025,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1748267",
@@ -1103,11 +1043,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1761241",
@@ -1116,7 +1054,7 @@
       "currentName": "[중복할인]독일 세탁·청소세제 품절대란템 쿠폰할인전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-36% 41,990원, 무료배송. 리뷰 4.8점, 15,865개",
+      "promoText": "-36% 41,990원, 무료배송. 리뷰 4.8점, 15,867개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-557236803616832.jpg?w=1200",
       "category": "cleaning",
       "campaignBadges": [
@@ -1131,13 +1069,13 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1786951",
       "url": "https://store.ohou.se/goods/1786951",
       "name": "[오늘의집 단독] 91,560원+3%할인 노아06 빅서랍 수납침대 프레임 SS/Q 매트선택",
-      "currentName": "[오늘의집 단독] 단하루 87,200원 노아 06 빅서랍 수납침대 프레임 SS/Q 매트선택",
+      "currentName": "[오늘의집 단독] 단하루 91,560원 노아 06 빅서랍 수납침대 프레임 SS/Q 매트선택",
       "currentPrice": 109000,
       "priceText": "109,000원",
       "promoText": "-35% 109,000원. 리뷰 4.7점, 10,120개",
@@ -1151,9 +1089,11 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [],
-      "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [
+        "currentName"
+      ],
+      "changeDetected": true,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1819851",
@@ -1171,11 +1111,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1981438",
@@ -1193,11 +1131,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "1981440",
@@ -1215,11 +1151,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2010198",
@@ -1239,7 +1173,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2019608",
@@ -1248,7 +1182,7 @@
       "currentName": "빠른배송! 우드레이 BEST상품 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-60% 9,900원. 리뷰 4.8점, 105,875개",
+      "promoText": "-60% 9,900원. 리뷰 4.8점, 105,884개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-467005140967488.png?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -1261,7 +1195,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2041273",
@@ -1279,11 +1213,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2093235",
@@ -1301,11 +1233,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2109112",
@@ -1323,11 +1253,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2111199",
@@ -1347,7 +1275,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2145546",
@@ -1367,7 +1295,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2158304",
@@ -1385,11 +1313,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2166181",
@@ -1398,7 +1324,7 @@
       "currentName": "[공식] 휘슬러 스테인레스 IH 냄비/프라이팬",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-43% 199,000원, 무료배송. 리뷰 4.9점, 6,024개",
+      "promoText": "-43% 199,000원, 무료배송. 리뷰 4.9점, 6,025개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-552309348356224.png?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -1411,7 +1337,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2180249",
@@ -1429,11 +1355,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2227855",
@@ -1451,11 +1375,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2315335",
@@ -1473,11 +1395,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2318560",
@@ -1497,7 +1417,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2352818",
@@ -1517,11 +1437,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2390698",
@@ -1539,11 +1457,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2543773",
@@ -1561,11 +1477,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2545282",
@@ -1583,11 +1497,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2628191",
@@ -1607,7 +1519,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2636441",
@@ -1625,11 +1537,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2636624",
@@ -1638,7 +1548,7 @@
       "currentName": "[국내 탈취제 브랜드 1위] BAS 바스 탈취제 외 전상품 특가 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-33% 19,800원, 무료배송. 리뷰 4.7점, 24,511개",
+      "promoText": "-33% 19,800원, 무료배송. 리뷰 4.7점, 24,512개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-413615653806144.png?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -1653,7 +1563,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2639869",
@@ -1673,7 +1583,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2667236",
@@ -1693,11 +1603,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2715483",
@@ -1715,11 +1623,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2804924",
@@ -1737,11 +1643,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2820734",
@@ -1759,11 +1663,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2866140",
@@ -1781,11 +1683,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2868834",
@@ -1803,11 +1703,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2881695",
@@ -1827,7 +1725,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2902642",
@@ -1836,7 +1734,7 @@
       "currentName": "잘풀리는집 도톰한 3겹 베스트 화장지 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-35% 25,800원, 무료배송. 리뷰 4.8점, 9,348개",
+      "promoText": "-35% 25,800원, 무료배송. 리뷰 4.8점, 9,350개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-538980138123392.jpg?w=1200",
       "category": "cleaning",
       "campaignBadges": [],
@@ -1849,7 +1747,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2940065",
@@ -1871,11 +1769,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2958313",
@@ -1884,7 +1780,7 @@
       "currentName": "환절기 두피 케어! 헤드앤숄더 특가 모음딜",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-30% 42,500원, 무료배송. 리뷰 4.9점, 21,273개",
+      "promoText": "-30% 42,500원, 무료배송. 리뷰 4.9점, 21,279개",
       "imageUrl": "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/deals/172066133020205699.jpg?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -1899,7 +1795,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "2993564",
@@ -1908,7 +1804,7 @@
       "currentName": "펩시 제로슈거 라임향 500ml*20개 (업소용) 외 골라담기",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-26% 17,000원, 무료배송. 리뷰 4.9점, 9,631개",
+      "promoText": "-26% 17,000원, 무료배송. 리뷰 4.9점, 9,633개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-557144757203072.jpg?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -1921,7 +1817,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3011495",
@@ -1930,7 +1826,7 @@
       "currentName": "무타공마켓 인기 생활용품 욕실선반/욕실화/미끄럼방지/발매트 등 BEST 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-18% 2,850원, 무료배송. 리뷰 4.7점, 187,239개",
+      "promoText": "-18% 2,850원, 무료배송. 리뷰 4.7점, 187,250개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-517896072401024.jpg?w=1200",
       "category": "storage",
       "campaignBadges": [],
@@ -1943,7 +1839,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3051695",
@@ -1961,11 +1857,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3091712",
@@ -1983,11 +1877,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3102674",
@@ -2005,11 +1897,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3288309",
@@ -2027,11 +1917,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3294625",
@@ -2053,7 +1941,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3312834",
@@ -2071,11 +1959,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3325168",
@@ -2093,11 +1979,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3334968",
@@ -2106,7 +1990,7 @@
       "currentName": "단독 매직캔 오브제 올화이트 휴지통, 매직캔 정품 리필 봉투 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-10% 59,000원, 무료배송. 리뷰 4.9점, 22,650개",
+      "promoText": "-10% 59,000원, 무료배송. 리뷰 4.9점, 22,652개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-487896569274496.png?w=1200",
       "category": "cleaning",
       "campaignBadges": [],
@@ -2119,7 +2003,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3335483",
@@ -2128,7 +2012,7 @@
       "currentName": "히포/오토실링/애니블리 냄새 차단 국민휴지통 모음",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-10% 59,000원, 무료배송. 리뷰 4.9점, 27,918개",
+      "promoText": "-10% 59,000원, 무료배송. 리뷰 4.9점, 27,920개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-398328035663872.jpg?w=1200",
       "category": "cleaning",
       "campaignBadges": [],
@@ -2141,7 +2025,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3340675",
@@ -2159,11 +2043,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3368060",
@@ -2181,11 +2063,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3391275",
@@ -2203,11 +2083,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3394297",
@@ -2216,7 +2094,7 @@
       "currentName": "베베숲 그린&에코블루 휴대 특가",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "44,800원, 무료배송. 리뷰 4.9점, 3,408개",
+      "promoText": "44,800원, 무료배송. 리뷰 4.9점, 3,409개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-564958877429824.png?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -2231,7 +2109,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3418039",
@@ -2240,7 +2118,7 @@
       "currentName": "포인트 되는 BEST 테이블웨어 공기/파스타볼/접시 모음",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-27% 19,900원. 리뷰 4.8점, 68,534개",
+      "promoText": "-27% 19,900원. 리뷰 4.8점, 68,536개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-561087483900032.avif?w=1200",
       "category": "kitchen",
       "campaignBadges": [],
@@ -2253,7 +2131,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3443428",
@@ -2262,7 +2140,7 @@
       "currentName": "신상출시! 더 부드러워진 데일리 프리미엄 타월 모음",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-17% 46,900원, 무료배송. 리뷰 4.8점, 3,769개",
+      "promoText": "-17% 46,900원, 무료배송. 리뷰 4.8점, 3,771개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-571060047872128.jpg?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -2275,7 +2153,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3464119",
@@ -2284,7 +2162,7 @@
       "currentName": "울샴푸/리큐/바세린/케라시스/2080 초특가!",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-54% 17,900원, 무료배송. 리뷰 4.9점, 9,224개",
+      "promoText": "-54% 17,900원, 무료배송. 리뷰 4.9점, 9,225개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-361472513577024.jpg?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -2295,9 +2173,11 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [],
-      "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [
+        "promoText"
+      ],
+      "changeDetected": true,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3510800",
@@ -2306,7 +2186,7 @@
       "currentName": "[오늘의집 단독] 코마사 디자인 수건/욕실화/욕실용품/빨래바구니 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-52% 56,900원, 무료배송. 리뷰 4.7점, 24,938개",
+      "promoText": "-52% 56,900원, 무료배송. 리뷰 4.7점, 24,940개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-548812805472384.png?w=1200",
       "category": "storage",
       "campaignBadges": [],
@@ -2319,7 +2199,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3535331",
@@ -2337,11 +2217,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3535471",
@@ -2359,11 +2237,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3550577",
@@ -2381,11 +2257,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3550622",
@@ -2403,11 +2277,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3552556",
@@ -2425,12 +2297,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "currentPrice",
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3585611",
@@ -2439,7 +2308,7 @@
       "currentName": "4리터 대용량 세제 수납 넓이 조절 트롤리/옷압축파우치/길이조절 정리함 특가",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-20% 11,900원, 무료배송. 리뷰 4.7점, 72,909개",
+      "promoText": "-20% 11,900원, 무료배송. 리뷰 4.7점, 72,912개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-559866342408320.jpg?w=1200",
       "category": "storage",
       "campaignBadges": [
@@ -2454,7 +2323,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3586260",
@@ -2472,11 +2341,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3630540",
@@ -2496,7 +2363,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3640258",
@@ -2514,11 +2381,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3688795",
@@ -2536,11 +2401,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3802848",
@@ -2549,7 +2412,7 @@
       "currentName": "[스페셜특가] 피에브 에어워셔 고체탈취제 모음전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-47% 56,400원, 무료배송. 리뷰 4.8점, 1,613개",
+      "promoText": "-47% 56,400원, 무료배송. 리뷰 4.8점, 1,614개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-549121655279616.jpg?w=1200",
       "category": "living",
       "campaignBadges": [
@@ -2560,9 +2423,11 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [],
-      "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [
+        "promoText"
+      ],
+      "changeDetected": true,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3830448",
@@ -2582,7 +2447,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3841622",
@@ -2591,7 +2456,7 @@
       "currentName": "[전품목 무료배송] 튼튼한 BEST 인기 빨래건조대 오늘의집 단독 출시",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-24% 29,500원, 무료배송. 리뷰 4.8점, 17,047개",
+      "promoText": "-24% 29,500원, 무료배송. 리뷰 4.8점, 17,049개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-440059564118016.jpg?w=1200",
       "category": "cleaning",
       "campaignBadges": [],
@@ -2604,7 +2469,7 @@
         "promoText"
       ],
       "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3919961",
@@ -2622,11 +2487,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3942620",
@@ -2644,11 +2507,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3959175",
@@ -2666,11 +2527,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "3980447",
@@ -2688,11 +2547,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4013160",
@@ -2712,7 +2569,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4018472",
@@ -2730,12 +2587,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "currentPrice",
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4028552",
@@ -2755,7 +2609,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4029436",
@@ -2775,7 +2629,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4043198",
@@ -2795,7 +2649,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4054074",
@@ -2813,11 +2667,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4054654",
@@ -2837,7 +2689,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4055202",
@@ -2855,11 +2707,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4090996",
@@ -2881,7 +2731,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4098697",
@@ -2890,7 +2740,7 @@
       "currentName": "프리미엄 니치 향수 방향제 자동분사기 디스펜서 SET 특별전",
       "currentPrice": null,
       "priceText": "",
-      "promoText": "-5% 37,700원, 무료배송. 리뷰 4.8점, 2,573개",
+      "promoText": "-5% 37,700원, 무료배송. 리뷰 4.8점, 2,575개",
       "imageUrl": "https://prs.ohousecdn.com/apne2/any/uploads/commerce/store/deal/v1-507106263302208.png?w=1200",
       "category": "living",
       "campaignBadges": [],
@@ -2899,9 +2749,11 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [],
-      "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [
+        "promoText"
+      ],
+      "changeDetected": true,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4106487",
@@ -2919,12 +2771,9 @@
       "curatorUrl": "",
       "linkNote": "",
       "syncError": "",
-      "changedFields": [
-        "currentPrice",
-        "promoText"
-      ],
-      "changeDetected": true,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "changedFields": [],
+      "changeDetected": false,
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4123452",
@@ -2944,7 +2793,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4125798",
@@ -2964,7 +2813,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4132044",
@@ -2984,7 +2833,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4137118",
@@ -3004,7 +2853,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4137119",
@@ -3024,7 +2873,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     },
     {
       "id": "4137158",
@@ -3044,7 +2893,7 @@
       "syncError": "",
       "changedFields": [],
       "changeDetected": false,
-      "syncedAt": "2026-12-31T13:57:13+00:00"
+      "syncedAt": "2026-12-31T23:12:07+00:00"
     }
   ]
 }
